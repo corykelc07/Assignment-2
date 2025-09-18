@@ -10,4 +10,4 @@ class SavingsAccount(BankAccount):
         interest = self.interest_rate * self.current_balance
         self.current_balance += interest
 
-        printf(f"Interest of ${interest} applied. New balance: ${self.current_balance}")
+        print(f"Interest of ${interest} applied. New balance: ${self.current_balance}")
