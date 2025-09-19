@@ -11,19 +11,20 @@ class BankAccount:
 
     def deposit(self, amount):
         self.current_balance += amount
-        print(f"{amount}$ has been deposited. Your new balance is : {self.current_balance}")
+        print(f"${amount} has been deposited. {self.customer_name}, your new balance is : ${self.current_balance}")
 
     def withdraw(self, amount):
         if self.current_balance - amount < self.minimum_balance:
-            print(f"Withdrawal of {amount}$ has failed, insufficient funds.")
+            print(f"Sorry {self.customer_name}! Withdrawal of ${amount} has failed, insufficient funds.")
             return False
         else:
             self.current_balance -= amount
-            print(f"{amount} has been withdrawn. Your new balance is : {self.current_balance}")
+            print(f"${amount} has been withdrawn. {self.customer_name}, your new balance is : ${self.current_balance}")
             return True
 
     def print_customer_information(self):
         print(f"Bank: {BankAccount.bank_title}")
         print(f"Customer Name: {self.customer_name}")
-        print(f"Current Balance: {self.current_balance}$")
-        print(f"Minimum Balance Needed: {self.minimum_balance}$")
+        print(f"Current Balance: ${self.current_balance}")
+        print(f"Minimum Balance Needed: ${self.minimum_balance}")
+        print("---------------")
