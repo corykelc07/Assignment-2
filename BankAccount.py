@@ -16,9 +16,11 @@ class BankAccount:
     def withdraw(self, amount):
         if self.current_balance - amount < self.minimum_balance:
             print(f"Withdrawal of {amount}$ has failed, insufficient funds.")
+            return False
         else:
             self.current_balance -= amount
             print(f"{amount} has been withdrawn. Your new balance is : {self.current_balance}")
+            return True
 
     def print_customer_information(self):
         print(f"Bank: {BankAccount.bank_title}")
