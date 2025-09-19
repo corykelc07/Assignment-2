@@ -25,6 +25,12 @@ class BankAccount:
     def print_customer_information(self):
         print(f"Bank: {BankAccount.bank_title}")
         print(f"Customer Name: {self.customer_name}")
+        if hasattr(self, 'interest_rate'):
+            print("Account Type: Savings")
+            print(f"Interest Rate: {self.interest_rate}")
+        else:
+            print("Account Type: Checking")
+            print(f"Transfer Limit: ${self.transfer_limit}")
         print(f"Current Balance: ${self.current_balance}")
         print(f"Minimum Balance Needed: ${self.minimum_balance}")
         print("---------------")
